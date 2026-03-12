@@ -1,6 +1,7 @@
 {
     "name": "jakubciszak/mg-codestandards",
     "description": "Code styles for Magento",
+    "type": "phpcodesniffer-standard",
     "bin": [
         "bin/codestandards"
     ],
